@@ -111,7 +111,7 @@ def run(context):
     try:
         _refresh()
         _enable()
-        definition = ui.commandDefinitions.addButtonDefinition(ID, 'RuEn: включить / выключить', 'Включить или выключить поддержку русской раскладки')
+        definition = ui.commandDefinitions.addButtonDefinition(ID, 'RuEn: включить / выключить', 'Включить или выключить поддержку русской раскладки', os.path.join(os.path.dirname(__file__), 'resources'))
         handler = Created()
         definition.commandCreated.add(handler)
         _handlers.append(handler)

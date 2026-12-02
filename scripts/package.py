@@ -27,6 +27,8 @@ manifest['version'] = version
 out = root / 'dist'
 out.mkdir(exist_ok=True)
 common = ['RuEn.py', 'RuEn.manifest', 'hotkeys.py']
+common.extend(path.relative_to(root / 'RuEn').as_posix()
+              for path in sorted((root / 'RuEn/resources').glob('*.png')))
 platforms = {'universal': ['libruen_v2.dylib', 'ruen_filter.dll'],
              'macos': ['libruen_v2.dylib'], 'windows': ['ruen_filter.dll']}
 for platform, libraries in platforms.items():

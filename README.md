@@ -1,4 +1,5 @@
 <h1 align="center">RuEn for Autodesk Fusion</h1>
+<p align="center"><img src="RuEn/resources/ruen-icon.png" width="160" alt="Janus above a keyboard key"></p>
 <p align="center"><strong>Keep your Fusion shortcuts working in Russian.</strong><br>Use assigned keyboard shortcuts in Fusion 360 without switching away from the Russian keyboard layout.</p>
 
 <p align="center"><a href="https://github.com/4FusionLab/RuEn/releases/latest"><strong>Download RuEn</strong></a> · <a href="README.ru.md">Русский</a> · <a href="https://github.com/4FusionLab/RuEn/issues">Report an issue</a></p>

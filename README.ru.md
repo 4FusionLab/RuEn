@@ -1,4 +1,5 @@
 <h1 align="center">RuEn для Autodesk Fusion</h1>
+<p align="center"><img src="RuEn/resources/ruen-icon.png" width="160" alt="Двуликий Янус над клавишей"></p>
 <p align="center"><strong>Горячие клавиши Fusion работают и на русской раскладке.</strong><br>Используйте назначенные сочетания клавиш Fusion 360 без переключения клавиатуры на английский язык.</p>
 
 <p align="center"><a href="https://github.com/4FusionLab/RuEn/releases/latest"><strong>Скачать RuEn</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/4FusionLab/RuEn/issues">Сообщить о проблеме</a></p>
